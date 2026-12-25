@@ -25,8 +25,8 @@ People directly affected as at 7 June (ACAPS citing Ukrinform/Suspilne),"67,800-
 "Affected structures, Antonivka and Dachi, 7 June (UNOSAT)",2025,2025,https://data.humdata.org/dataset/1d8d6125-67e5-4c16-877f-8bca05eff1fb,yes,feature count of the UNOSAT layer
 "Affected structures, Oleshky City, 7 June (UNOSAT)",8016,8016,https://data.humdata.org/dataset/2d071716-cb7b-43e8-ba7e-656ddea6dcd9,yes,feature count of the UNOSAT layer
 "Affected structures, Solontsi and Pidlisne, 7 June (UNOSAT)",1083,1083,https://data.humdata.org/dataset/ff184f78-ecac-45aa-8374-1fa206aecbfa,yes,feature count of the UNOSAT layer
-"Affected structures, Kardashynka and Kokhany, 7 June (UNOSAT)",8728,,,n/a,layer in the shared archive; no HDX description in the manifest
-"Affected structures, Hola Prystan, 8 June (UNOSAT)",7503,,,n/a,layer in the shared archive; no HDX description in the manifest
+"Affected structures, Kardashynka and Kokhany, 7 June (UNOSAT)",8728,8728,https://data.humdata.org/dataset/08091519-3650-423f-8a64-4cfbe7731e37,yes,feature count of the UNOSAT layer
+"Affected structures, Hola Prystan, 8 June (UNOSAT)",7503,,https://data.humdata.org/dataset/0cdfb4a5-efa0-4b96-8c14-1547a2c5f4ab,n/a,"feature count of the 8 June layer; the HDX page states a figure for 17 June only (about 1,300 structures)"
 "Affected structures in the areas UNOSAT analysed on 6-8 June, left bank",25676,,,n/a,"sum of the analysed areas only; UNOSAT chose these areas, so this is not a full count"
 "Affected structures in the areas UNOSAT analysed on 6-8 June, right bank",6327,,,n/a,"sum of the analysed areas only; UNOSAT chose these areas, so this is not a full count"
 "Affected structures in all analysed areas, 6-8 June",32003,,,n/a,"sum of the two banks; shown rounded to ~32,000"

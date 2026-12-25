@@ -32,8 +32,8 @@ STRUCTURES = [
     ("WV3_20230607_DamageStructure_AntonivkaCity_Dachicity", "WV3_20230607_AreaOfInterest_Antonivka_DachiCity_Boundary", "Antonivka and Dachi, 7 June", "1d8d6125-67e5-4c16-877f-8bca05eff1fb", 1366 + 659),
     ("WV3_20230607_DamageStructure_OleshkyCity_Boundary", "WV3_20230607_AreaOfInterest_OleshkyCity_Boundary", "Oleshky City, 7 June", "2d071716-cb7b-43e8-ba7e-656ddea6dcd9", 8016),
     ("WV3_20230607_DamageStructure_Solontsi_PidlisneVillages", "WV3_20230607_AreaOfInterest_Solontsi_PidlisneVillages", "Solontsi and Pidlisne, 7 June", "ff184f78-ecac-45aa-8374-1fa206aecbfa", 1070 + 13),
-    ("WV3_20230607_DamageStructure_Kardashynka_Kokhany", "WV3_20230607_AreaOfInterest_Kardashynka_Kokhany", "Kardashynka and Kokhany, 7 June", None, None),
-    ("WV3_20230608_DamageStructure_HolaPrystan", "WV3_20230608_AreaOfInterest_HolaPrystan", "Hola Prystan, 8 June", None, None),
+    ("WV3_20230607_DamageStructure_Kardashynka_Kokhany", "WV3_20230607_AreaOfInterest_Kardashynka_Kokhany", "Kardashynka and Kokhany, 7 June", "08091519-3650-423f-8a64-4cfbe7731e37", 8728),
+    ("WV3_20230608_DamageStructure_HolaPrystan", "WV3_20230608_AreaOfInterest_HolaPrystan", "Hola Prystan, 8 June", "0cdfb4a5-efa0-4b96-8c14-1547a2c5f4ab", None),
 ]
 
 
@@ -123,7 +123,7 @@ def main() -> None:
         if stated is not None:
             add(f"Affected structures, {label} (UNOSAT)", n, stated, HDX + hid, verdict(n, stated, 0.5), "feature count of the UNOSAT layer")
         else:
-            add(f"Affected structures, {label} (UNOSAT)", n, "", "", "n/a", "layer in the shared archive; no HDX description in the manifest")
+            add(f"Affected structures, {label} (UNOSAT)", n, "", HDX + hid, "n/a", "feature count of the 8 June layer; the HDX page states a figure for 17 June only (about 1,300 structures)")
     s = pd.DataFrame(srows)
     s.to_csv(TAB / "affected_structures_by_area.csv", index=False, encoding="utf-8")
     sb = s.groupby("bank")["structures"].sum()
