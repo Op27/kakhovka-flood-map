@@ -1,0 +1,19 @@
+{
+  "author": "",
+  "link": "op27.github.io/kakhovka-flood-map",
+  "created": "Created 25 December 2026.",
+  "sources": "UNOSAT FL20230606UKR via HDX (flood, structures; CC BY-SA); Kontur Population, 2022 and 2023 releases (CC BY); OCHA COD-AB (boundaries; CC BY-IGO); ACAPS Briefing note, 9 June 2023 (access, evacuations, reservoir).",
+  "disclaimer": "The boundaries and names shown do not imply official endorsement or acceptance.",
+  "independent": "Independent product based on open data; not a United Nations publication.",
+  "labels": {
+    "land": "Flooded land, 6–9 June",
+    "people": "Residents on flooded land (estimate)",
+    "structures": "Affected structures in {{ n.areas }} areas analysed"
+  },
+  "access": {
+    "right_title": "Right bank: evacuations",
+    "right": "Nearly 2,000 people evacuated by 8 June.",
+    "left_title": "Left bank: access blocked",
+    "left": "At least 4,000 evacuated, according to Russian-installed authorities."
+  }
+}

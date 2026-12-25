@@ -1,0 +1,48 @@
+{# Shared building blocks. Import with: {% import "parts.html.j2" as p with context %} #}
+
+{% macro band(country, title, meta) %}
+<header class="band"><h1><span class="country">{{ country }}</span> {{ title }}</h1><div class="meta">{% for m in meta %}{{ m }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div></header>
+{% endmacro %}
+
+{% macro sec(title, sub="") %}
+<div class="sec"><h2>{{ title }}</h2>{% if sub %}<p>{{ sub }}</p>{% endif %}</div>
+{% endmacro %}
+
+{% macro keyfigures(items) %}
+<div class="kf">{% for f in items %}<div><b>{{ f.value }}</b><span>{{ f.label }}</span></div>{% endfor %}</div>
+{% endmacro %}
+
+{% macro key(water=True) %}
+<div class="key"><span><i class="right"></i>Flooded, right bank</span><span><i class="left"></i>Flooded, left bank</span>{% if water %}<span><i class="water"></i>Normal water</span>{% endif %}</div>
+{% endmacro %}
+
+{# one bar; low..high drawn as solid + tint when a range is given; width = share of `top` that maps to `span` % #}
+{% macro bar(bank, low, high, top, text, span=62) %}
+<div class="row {{ bank }}"><div class="bar" style="width:{{ '%.1f'|format(high / top * span) }}%"><i class="solid" style="width:{{ '%.1f'|format(low / high * 100) }}%"></i><i class="more" style="flex:1"></i></div><span class="val">{{ text }}</span></div>
+{% endmacro %}
+
+{% macro metric(title, right, left, top, rtext, ltext, span=62) %}
+<div class="metric"><h3>{{ title }}</h3><div class="bars">
+<span class="lab">Right bank</span>{{ bar("right", right[0], right[1], top, rtext, span) }}
+<span class="lab">Left bank</span>{{ bar("left", left[0], left[1], top, ltext, span) }}
+</div></div>
+{% endmacro %}
+
+{% macro banks(n, labels, span=62) %}
+{% set b = n.raw.banks %}
+{{ metric(labels.land, [b.right.km2, b.right.km2], [b.left.km2, b.left.km2], b.left.km2, n.flood_right ~ " km²", n.flood_left ~ " km²", span) }}
+{{ metric(labels.people, [b.right.low, b.right.high], [b.left.low, b.left.high], b.right.high, n.people_right, n.people_left, span) }}
+{{ metric(labels.structures, [b.right.structures, b.right.structures], [b.left.structures, b.left.structures], b.left.structures, n.structures_right, n.structures_left, span) }}
+{% endmacro %}
+
+{% macro access(a) %}
+<div class="access"><div class="right"><b>{{ a.right_title }}</b>{{ a.right }}</div><div class="left"><b>{{ a.left_title }}</b>{{ a.left }}</div></div>
+{% endmacro %}
+
+{% macro hromadas(rows, span=62) %}
+<div class="bars">{% for r in rows %}<span class="lab">{{ r.name }}</span>{{ bar(r.bank, r.low, r.high, rows[0].high, (r.low|r100) ~ "–" ~ (r.high|r100), span) }}{% endfor %}</div>
+{% endmacro %}
+
+{% macro foot(c) %}
+<footer class="foot"><b>Sources:</b> {{ c.sources }} {{ c.disclaimer }} {{ c.independent }} {{ c.created }}{% if c.author %} {{ c.author }}.{% endif %}{% if c.link %} {{ c.link }}{% endif %}</footer>
+{% endmacro %}

@@ -1,0 +1,4 @@
+bank,flooded_km2,pop_area_weighted_kontur20220630,pop_area_weighted_kontur20231101,pop_hex_touch_kontur20220630,pop_hex_touch_kontur20231101,estimate_low,estimate_high,estimate_mid,hromadas_with_flooding
+left,339.3,34300,25200,55900,49000,25200,34300,29800,5.0
+right,277.2,62100,42600,179600,127800,42600,62100,52300,10.0
+total,616.5,96400,67800,235500,176900,67800,96400,82100,15.0

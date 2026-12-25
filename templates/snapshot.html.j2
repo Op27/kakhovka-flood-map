@@ -1,0 +1,31 @@
+{% import "parts.html.j2" as p with context %}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{{ c.country }} {{ c.title }}</title><style>
+{{ css("tokens.css") }}
+@page { size: 420mm 297mm; margin: 0; }
+:root { --u: 11.2pt; --pad: 10mm; }
+.page { width: 420mm; height: 297mm; overflow: hidden; display: flex; flex-direction: column; }
+.body { flex: 1; min-height: 0; padding: 4.5mm 10mm 5mm; display: flex; flex-direction: column; gap: 4mm; }
+.top { display: grid; grid-template-columns: 88mm 1fr; gap: 7mm; align-items: center; }
+.top .kf span { white-space: nowrap; }
+.lead { line-height: 1.32; font-size: calc(var(--u) * 1.04); }
+.main { display: grid; grid-template-columns: 252mm 1fr; gap: 8mm; }
+.side { --u: 12.4pt; display: flex; flex-direction: column; justify-content: space-between; }
+.strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4mm; }
+.strip h3 { font-size: calc(var(--u) * 1); display: flex; justify-content: space-between; margin-bottom: 1mm; }
+.strip h3 span { color: var(--ink-2); font-weight: 400; } 
+</style></head><body><div class="page">
+{{ p.band(c.country, c.title, c.meta) }}
+<div class="body">
+  <div class="top"><p class="lead">{{ c.lead }}</p>{{ p.keyfigures(c.key_figures) }}</div>
+  <div class="main">
+    <div>{{ p.sec(c.map_title, c.map_sub) }}<div class="mapbox">{{ m.draw(1008, 584, unit=1.15, km=20) }}{{ p.key() }}</div></div>
+    <div class="side">
+      <div>{{ p.sec(c.banks_title) }}{{ p.banks(n, c.labels, 54) }}{{ p.access(c.access) }}</div>
+      <div>{{ p.sec(c.people_title, c.people_sub) }}{{ p.hromadas(n.raw.hromadas[:5], 50) }}</div>
+    </div>
+  </div>
+  <div>{{ p.sec(c.strip_title, c.strip_sub) }}
+    <div class="strip">{% for d in n.raw.dates %}<div><h3>{{ d.label }}{% if d.id in ("iceye_0607", "s2_0613") %}*{% endif %} <span>{{ d.total|r0 }} km²</span></h3>{{ m.draw(300, 144, bbox=(32.18, 46.42, 33.45, 46.95), product=d.id, towns=None, bank_labels=False, furniture=False, dam=False) }}</div>{% endfor %}</div>
+  </div>
+  <div><p class="foot" style="border:0;padding:0 0 1mm">{{ c.notes }}</p>{{ p.foot(c) }}</div>
+</div></div></body></html>

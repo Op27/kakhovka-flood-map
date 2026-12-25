@@ -1,0 +1,63 @@
+adm3_pcode,adm3_name,adm2_name,adm1_name,bank,land_km2_left,land_km2_right,bank_method
+UA0114049,Suvorovska,Perekopskyi,Autonomous Republic of Crimea,left,12.5,0.0,majority of land area
+UA6506001,Askaniia-Nova,Kakhovskyi,Khersonska,left,21.4,0.0,majority of land area
+UA6508001,Bekhterska,Skadovskyi,Khersonska,left,286.7,0.0,majority of land area
+UA6506029,Chaplynska,Kakhovskyi,Khersonska,left,640.7,0.0,majority of land area
+UA6508017,Chulakivska,Skadovskyi,Khersonska,left,831.1,0.0,majority of land area
+UA6508005,Dolmativska,Skadovskyi,Khersonska,left,226.5,0.0,majority of land area
+UA6508003,Holoprystanska,Skadovskyi,Khersonska,left,789.6,0.0,majority of land area
+UA6506007,Hornostaivska,Kakhovskyi,Khersonska,left,,,set by hand: Hornostaivska: south shore of the Kakhovka Reservoir; cut off by the North Crimean Canal in the mask
+UA6506011,Kakhovska,Kakhovskyi,Khersonska,left,165.0,0.0,majority of land area
+UA6508007,Kalanchatska,Skadovskyi,Khersonska,left,408.8,0.0,majority of land area
+UA6506027,Khrestivska,Kakhovskyi,Khersonska,left,274.0,0.0,majority of land area
+UA6506013,Kostiantynivska,Kakhovskyi,Khersonska,left,29.8,0.0,majority of land area
+UA6508009,Lazurnenska,Skadovskyi,Khersonska,left,1.0,0.0,majority of land area
+UA6506015,Liubymivska,Kakhovskyi,Khersonska,left,120.9,0.0,majority of land area
+UA6508011,Myrnenska,Skadovskyi,Khersonska,left,122.6,0.0,majority of land area
+UA6506017,Novokakhovska,Kakhovskyi,Khersonska,left,169.2,29.8,majority of land area
+UA6508013,Novomykolaivska,Skadovskyi,Khersonska,left,214.7,0.0,majority of land area
+UA6510011,Oleshkivska,Khersonskyi,Khersonska,left,722.0,0.0,majority of land area
+UA6506019,Prysyvaska,Kakhovskyi,Khersonska,left,103.2,0.0,majority of land area
+UA6508015,Skadovska,Skadovskyi,Khersonska,left,365.9,0.0,majority of land area
+UA6506025,Tavriiska,Kakhovskyi,Khersonska,left,227.5,0.0,majority of land area
+UA6506023,Tavrychanska,Kakhovskyi,Khersonska,left,75.6,0.0,majority of land area
+UA6510003,Velykokopanivska,Khersonskyi,Khersonska,left,111.1,0.0,majority of land area
+UA6506003,Velykolepetyska,Kakhovskyi,Khersonska,left,,,set by hand: Velykolepetyska: south shore of the Kakhovka Reservoir; cut off by the North Crimean Canal in the mask
+UA6510005,Vynohradivska,Khersonskyi,Khersonska,left,359.3,0.0,majority of land area
+UA6510019,Yuvileina,Khersonskyi,Khersonska,left,469.7,0.0,majority of land area
+UA6506009,Zelenopidska,Kakhovskyi,Khersonska,left,308.2,0.0,majority of land area
+UA6502001,Beryslavska,Beryslavskyi,Khersonska,right,0.0,403.5,majority of land area
+UA6510001,Bilozerska,Khersonskyi,Khersonska,right,0.0,340.2,majority of land area
+UA6502003,Borozenska,Beryslavskyi,Khersonska,right,0.0,325.7,majority of land area
+UA6510017,Chornobaivska,Khersonskyi,Khersonska,right,0.0,239.5,majority of land area
+UA6510007,Darivska,Khersonskyi,Khersonska,right,0.0,391.3,majority of land area
+UA6502009,Kalynivska,Beryslavskyi,Khersonska,right,0.0,197.2,majority of land area
+UA6510015,Khersonska,Khersonskyi,Khersonska,right,5.1,307.8,majority of land area
+UA6510009,Muzykivska,Khersonskyi,Khersonska,right,0.0,125.6,majority of land area
+UA6502013,Mylivska,Beryslavskyi,Khersonska,right,0.0,432.5,majority of land area
+UA6502017,Novooleksandrivska,Beryslavskyi,Khersonska,right,0.0,102.0,majority of land area
+UA6502019,Novoraiska,Beryslavskyi,Khersonska,right,0.0,317.3,majority of land area
+UA6502015,Novovorontsovska,Beryslavskyi,Khersonska,right,0.0,4.2,majority of land area
+UA6510013,Stanislavska,Khersonskyi,Khersonska,right,0.0,200.2,majority of land area
+UA6502021,Tiahynska,Beryslavskyi,Khersonska,right,0.0,376.1,majority of land area
+UA6502005,Velykooleksandrivska,Beryslavskyi,Khersonska,right,0.0,523.0,majority of land area
+UA6502007,Vysokopilska,Beryslavskyi,Khersonska,right,0.0,0.2,majority of land area
+UA4802001,Bashtanska,Bashtanskyi,Mykolaivska,right,0.0,178.3,majority of land area
+UA4802003,Bereznehuvatska,Bashtanskyi,Mykolaivska,right,0.0,479.2,majority of land area
+UA4806007,Halytsynivska,Mykolaivskyi,Mykolaivska,right,0.0,235.2,majority of land area
+UA4802009,Horokhivska,Bashtanskyi,Mykolaivska,right,0.0,285.0,majority of land area
+UA4802011,Inhulska,Bashtanskyi,Mykolaivska,right,0.0,465.5,majority of land area
+UA4806011,Kostiantynivska,Mykolaivskyi,Mykolaivska,right,0.0,302.8,majority of land area
+UA4806013,Kutsurubska,Mykolaivskyi,Mykolaivska,right,,,set by hand: Kutsurubska: north shore of the Dnipro-Buh estuary; cut off by the Southern Buh estuary
+UA4806017,Mishkovo-Pohorilivska,Mykolaivskyi,Mykolaivska,right,0.0,159.7,majority of land area
+UA4806015,Mykolaivska,Mykolaivskyi,Mykolaivska,right,0.0,258.8,majority of land area
+UA4806021,Novoodeska,Mykolaivskyi,Mykolaivska,right,0.0,10.4,majority of land area
+UA4806025,Ochakivska,Mykolaivskyi,Mykolaivska,right,,,set by hand: Ochakivska: north shore of the Dnipro-Buh estuary (the hromada also includes the Kinburn Spit on the south shore)
+UA4806029,Radsadivska,Mykolaivskyi,Mykolaivska,right,0.0,42.7,majority of land area
+UA4806037,Shevchenkivska,Mykolaivskyi,Mykolaivska,right,0.0,506.8,majority of land area
+UA4802023,Shyrokivska,Bashtanskyi,Mykolaivska,right,0.0,216.7,majority of land area
+UA4802019,Snihurivska,Bashtanskyi,Mykolaivska,right,0.0,635.6,majority of land area
+UA4806033,Sukhoielanetska,Mykolaivskyi,Mykolaivska,right,0.0,38.1,majority of land area
+UA4806003,Vesnianska,Mykolaivskyi,Mykolaivska,right,0.0,9.0,majority of land area
+UA4806005,Voskresenska,Mykolaivskyi,Mykolaivska,right,0.0,342.9,majority of land area
+UA4806027,Zavodska,Mykolaivskyi,Mykolaivska,right,0.0,386.8,majority of land area

@@ -1,0 +1,70 @@
+/* Design tokens and shared parts. Change colours, type and spacing here only.
+   Colours: UNHCR Data Visualization Guidelines (dataviz.unhcr.org/guidance). Font: Arial (one of UNHCR's approved fonts).
+   Rule: blue = right bank / main colour, yellow = left bank, pale blue = normal water, grey = everything else.
+   --u is the base size of a product; every size below is a multiple of it. */
+:root {
+  --blue: #0072BC; --blue-dark: #05568B; --blue-pale: #CDE3F1; --blue-mid: #8FC1E1;
+  --yellow: #E4A202; --yellow-text: #684D0B;
+  --ink: #262626; --ink-2: #4D4D4D; --grey: #737373; --rule: #BFBFBF; --line: #E5E5E5; --panel: #F4F6F8; --land: #F3F3F1;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #fff; line-height: 1.3; font-variant-numeric: tabular-nums; }
+
+/* header band */
+.band { background: var(--blue); color: #fff; display: flex; justify-content: space-between; align-items: center; padding: calc(var(--u) * .8) var(--pad); }
+.band h1 { font-size: calc(var(--u) * 2.1); line-height: 1.1; font-weight: 700; }
+.band .country { font-weight: 400; }
+.band .meta { text-align: right; font-size: calc(var(--u) * 1.05); line-height: 1.35; }
+
+/* section title: finding in bold, what is shown in grey */
+.sec { border-top: 2px solid var(--blue); padding-top: calc(var(--u) * .4); margin-bottom: calc(var(--u) * .5); }
+.sec h2 { text-wrap: balance; font-size: calc(var(--u) * 1.3); line-height: 1.2; color: var(--blue); }
+.sec p { font-size: calc(var(--u) * .92); color: var(--ink-2); }
+
+/* key figures */
+.kf { display: flex; justify-content: space-between; }
+.kf > div { padding: 0 calc(var(--u) * 1); border-left: 1px solid var(--rule); }
+.kf > div:first-child { padding-left: 0; border-left: 0; }
+.kf b { display: block; font-size: calc(var(--u) * 2.3); line-height: 1.1; color: var(--blue); white-space: nowrap; }
+.kf span { display: block; font-size: calc(var(--u) * .98); line-height: 1.25; color: var(--ink); }
+
+/* bank comparison and bars */
+.bars { display: grid; grid-template-columns: max-content 1fr; column-gap: calc(var(--u) * .7); row-gap: calc(var(--u) * .28); align-items: center; font-size: calc(var(--u) * 1); }
+.bars .lab { color: var(--ink); white-space: nowrap; }
+.bars .row { display: flex; align-items: center; gap: calc(var(--u) * .5); }
+.bars .bar { display: flex; height: calc(var(--u) * 1.15); }
+.bars .bar i { display: block; height: 100%; }
+.right .solid, i.right { background: var(--blue); } .left .solid, i.left { background: var(--yellow); }
+.right .more { background: var(--blue); opacity: .38; } .left .more { background: var(--yellow); opacity: .42; }
+.bars .val { font-weight: 700; white-space: nowrap; }
+.metric { margin-bottom: calc(var(--u) * .75); }
+.metric h3 { font-size: calc(var(--u) * 1); margin-bottom: calc(var(--u) * .25); }
+.key { display: flex; flex-wrap: wrap; gap: calc(var(--u) * .3) calc(var(--u) * 1.2); font-size: calc(var(--u) * .92); color: var(--ink-2); align-items: center; }
+.key i { display: inline-block; width: calc(var(--u) * 1); height: calc(var(--u) * .75); margin-right: calc(var(--u) * .35); vertical-align: baseline; }
+.key i.water { background: var(--blue-pale); }
+.access { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * .8); font-size: calc(var(--u) * 1); }
+.access > div { border-left: calc(var(--u) * .35) solid var(--blue); padding-left: calc(var(--u) * .6); }
+.access > div.left { border-color: var(--yellow); }
+.access b { display: block; }
+
+.foot { font-size: calc(var(--u) * .74); color: var(--ink-2); line-height: 1.35; border-top: 1px solid var(--rule); padding-top: calc(var(--u) * .4); }
+
+/* maps */
+.mapbox { position: relative; }
+.mapbox .key { position: absolute; left: calc(var(--u) * .7); top: calc(var(--u) * .7); background: #ffffffe6; padding: calc(var(--u) * .4) calc(var(--u) * .6); flex-direction: column; align-items: flex-start; }
+svg.map, svg.chart { display: block; width: 100%; height: auto; }
+.m-sea { fill: var(--blue-pale); } .m-land { fill: var(--land); } .m-water { fill: var(--blue-pale); }
+.m-adm3 { fill: none; stroke: #DDDDDA; stroke-width: .6; } .m-adm1 { fill: none; stroke: #A9A9A6; stroke-width: .8; stroke-dasharray: 5 2.5; }
+.m-flood.right { fill: var(--blue); } .m-flood.left { fill: var(--yellow); }
+.m-flood.pale { fill: var(--blue-mid); }
+.m-circle { stroke: #fff; stroke-width: 1.4; } .m-circle.right { fill: var(--blue); } .m-circle.left { fill: var(--yellow); }
+.m-town { fill: var(--ink); stroke: #fff; stroke-width: 1; } .m-dam { fill: var(--ink); }
+.m-scale { fill: none; stroke: var(--ink); stroke-width: 1.4; }
+.m-inset { fill: #fff; stroke: var(--rule); stroke-width: .8; } .m-ukr { fill: #DCDCDA; } .m-frame { fill: none; stroke: var(--blue); stroke-width: 1.8; }
+svg text { font-family: Arial, Helvetica, sans-serif; fill: var(--ink); }
+svg.map text { paint-order: stroke; stroke: #fff; stroke-width: 2.6px; stroke-linejoin: round; stroke-opacity: .9; }
+.t-dam, .t-bank, .t-val { font-weight: 700; } .t-bank.right { fill: var(--blue-dark); } .t-bank.left { fill: var(--yellow-text); }
+.t-note, .t-axis { fill: var(--ink-2); } .t-adm { fill: var(--grey); letter-spacing: 1px; } .t-water { fill: var(--blue-dark); font-style: italic; }
+.grid { stroke: var(--line); fill: none; } .axis { stroke: var(--grey); fill: none; }
+.line { fill: none; stroke: var(--blue); } .dot { fill: var(--blue); stroke: #fff; stroke-width: 2; }

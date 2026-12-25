@@ -1,0 +1,17 @@
+{
+  "country": "UKRAINE",
+  "title": "Kakhovka Dam flooding",
+  "before": {"label": "3–5 June", "value": "Normal water", "sub": "Before the breach, from satellite images"},
+  "sub": "Land under flood water, by satellite image date",
+  "chart": "Flooded land, km²",
+  "note": "* {{ n.unseen_0613 }}% of the flood zone was not visible on 13 June. Sensors differ between dates.",
+  "end": {"title": "The flood in five figures",
+    "key_figures": [
+      {"value": "~{{ n.flood_max }} km²", "label": "land flooded at some point between 6 and 9 June"},
+      {"value": "{{ n.people }}", "label": "residents on that land (modelled estimate)"},
+      {"value": "{{ n.left_share }}%", "label": "of the flooded land was on the left bank, where humanitarian access was blocked"},
+      {"value": "~{{ n.structures }}", "label": "affected structures in the {{ n.areas }} areas analysed"},
+      {"value": "~{{ n.flood_0621 }} km²", "label": "still flooded on 21 June"}
+    ]},
+  "short_sources": "Data: UNOSAT, OCHA COD-AB, Kontur Population, ACAPS. Independent product, not a United Nations publication."
+}

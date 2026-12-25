@@ -1,0 +1,128 @@
+{% import "parts.html.j2" as p with context %}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="{{ csp }}"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ c.country }} {{ c.title }}</title><style>
+{{ css("tokens.css") }}
+:root { --u: 14px; --pad: 20px; }
+body { background: #ECEEF0; }
+.app { max-width: 1240px; margin: 0 auto; background: #fff; min-height: 100vh; }
+.wrap { padding: 14px var(--pad) 18px; }
+button, th { font: inherit; } button { cursor: pointer; border: 0; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; } .tabs button { padding: 9px 16px; background: var(--line); color: var(--blue-dark); font-weight: 700; font-size: 14px; } .tabs button[aria-selected=true] { background: var(--blue); color: #fff; }
+.ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 14px; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--blue); } .seg button { background: #fff; color: var(--blue-dark); padding: 6px 12px; font-size: 13.5px; border-right: 1px solid var(--blue); } .seg button:last-child { border-right: 0; } .seg button[aria-pressed=true] { background: var(--blue); color: #fff; }
+.lbl { font-size: 13px; color: var(--ink-2); margin-right: 8px; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 1px; }
+.kf { margin-bottom: 16px; padding: 12px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); } .kf > div { flex: 1 1 auto; } .kf > div:first-child { flex: 0 0 22%; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 22px; } .grid2.even { grid-template-columns: 1fr 1fr; }
+section[hidden] { display: none; }
+.layer { opacity: 0; visibility: hidden; transition: opacity .6s, visibility 0s .6s; } .layer.on { opacity: 1; visibility: visible; transition: opacity .6s; }
+.daterow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.play { display: inline-flex; align-items: center; gap: 6px; background: none; color: var(--blue-dark); font-size: 13.5px; padding: 6px 8px; } .play:hover { text-decoration: underline; } .play svg { width: 11px; height: 12px; fill: currentColor; } .play .p1, .play.on .p0 { display: none; } .play.on .p1 { display: inline; }
+.m a { color: var(--blue); } .m .links { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; margin-top: 3px; }
+.m-hit { fill: #fff; fill-opacity: 0; stroke: none; cursor: pointer; } .m-hit:hover, .m-hit.on { stroke: var(--ink); stroke-width: 1.8; }
+.m-circle { cursor: pointer; } .m-circle.on { stroke: var(--ink); stroke-width: 2.5; }
+.off-right .m-flood.right, .off-left .m-flood.left, .off-right .m-circle.right, .off-left .m-circle.left { opacity: .12; }
+.dbars { display: grid; gap: 13px; } .dbars button { display: grid; grid-template-columns: 68px 1fr 40px; align-items: center; gap: 8px; background: none; text-align: left; font-size: 14px; padding: 3px 4px; color: var(--ink); } .dbars button[aria-pressed=true] { background: var(--blue-pale); font-weight: 700; } .dbars .t { display: flex; height: 24px; } .dbars .t i { display: block; height: 100%; } .dbars .v { text-align: right; }
+.info { background: var(--panel); border-left: 5px solid var(--blue); padding: 10px 14px; margin: 18px 0; font-size: 14px; min-height: 86px; } .info b { font-size: 16px; } .info table { margin-top: 4px; border-spacing: 0; } .info td { padding: 1px 14px 1px 0; }
+.note { font-size: 12px; color: var(--ink-2); margin-top: 10px; }
+table.t { width: 100%; border-collapse: collapse; font-size: 13.5px; } .t th { background: var(--blue); color: #fff; padding: 0; text-align: right; } .t th button { background: none; color: #fff; font-weight: 700; padding: 7px 8px; width: 100%; text-align: inherit; } .t th:first-child, .t td:first-child { text-align: left; } .t td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; } .t tbody tr:hover, .t tr.on { background: var(--blue-pale); } .t td i { display: inline-block; width: 10px; height: 10px; margin-right: 7px; }
+.scroll { overflow-x: auto; }
+.m { display: grid; grid-template-columns: 200px 1fr; gap: 14px 20px; font-size: 15px; line-height: 1.45; max-width: 900px; margin: 6px 0 20px; } .m b { color: var(--blue); }
+.metric { margin-bottom: 16px; }
+section { margin-bottom: 14px; }
+@media (prefers-reduced-motion: reduce) { .layer, .layer.on { transition: none; } }
+@media (max-width: 860px) { .band .meta { display: none; } .mapbox .key { position: static; flex-direction: row; padding: 8px 0 0; } .t-town, .t-note, .t-dam, .t-bank { font-size: 17px; } .ctl { margin-bottom: 10px; } .grid2, .grid2.even { grid-template-columns: minmax(0, 1fr); } .band h1 { font-size: 22px; } .kf { flex-wrap: wrap; gap: 12px 0; } .kf > div, .kf > div:first-child { flex: 1 1 45%; padding: 0 10px 0 0; border: 0; } .kf b { font-size: 24px; } .m { grid-template-columns: minmax(0, 1fr); gap: 2px; } .m > span { margin-bottom: 12px; } }
+</style></head><body><div class="app" id="app">
+{{ p.band(c.country, c.title, c.meta) }}
+<div class="wrap">
+  <div class="ctl"><div class="tabs" role="tablist">{% for t in c.tabs %}<button role="tab" id="t{{ loop.index0 }}" aria-controls="s{{ loop.index0 }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ t }}</button>{% endfor %}</div>
+    <div><span class="lbl" id="bl">Bank</span><span class="seg" role="group" aria-labelledby="bl" id="bank"><button data-bank="all" aria-pressed="true">Both</button><button data-bank="right" aria-pressed="false">Right</button><button data-bank="left" aria-pressed="false">Left</button></span></div></div>
+  <div class="kf" id="kf" aria-live="polite"></div>
+
+  <section id="s0" role="tabpanel" aria-labelledby="t0"><div class="grid2">
+    <div>{{ p.sec(c.map.title, c.map.sub) }}<div class="daterow"><div class="seg" id="dates" role="group" aria-label="Date">{% for d in dates %}<button data-product="{{ d.id }}" aria-pressed="false">{{ d.label }}</button>{% endfor %}</div><button class="play" id="play"><svg viewBox="0 0 11 12" aria-hidden="true"><path class="p0" d="M0 0L11 6L0 12Z"/><path class="p1" d="M0 0H4V12H0ZM7 0H11V12H7Z"/></svg><span></span></button></div>
+      <div class="mapbox" id="map0">{{ m.draw(780, 560, product=ids, hits=codes) }}{{ p.key() }}</div></div>
+    <div>{{ p.sec(c.map.chart, c.map.chart_sub) }}<div class="dbars" id="dbars"></div><div class="info" id="info0"></div><p class="note">{{ c.map.note }}</p></div>
+  </div></section>
+
+  <section id="s1" role="tabpanel" aria-labelledby="t1" hidden><div class="grid2 even">
+    <div>{{ p.sec(c.people.title, c.people.sub) }}<div id="map1">{{ m.draw(600, 520, circles=n.raw.hromadas, hromadas=True) }}</div><div class="info" id="info1"></div></div>
+    <div>{{ p.sec(c.people.table, c.people.table_sub) }}<div class="scroll"><table class="t" id="tab"><thead><tr><th><button data-k="name">Hromada</button></th><th><button data-k="km2">Flooded km²</button></th><th><button data-k="share">% of area</button></th><th><button data-k="high">Residents (estimate)</button></th></tr></thead><tbody></tbody></table></div><p class="note">{{ c.people.note }}</p></div>
+  </div></section>
+
+  <section id="s2" role="tabpanel" aria-labelledby="t2" hidden><div class="grid2 even">
+    <div>{{ p.sec(c.banks.title, c.banks.sub) }}{{ p.banks(n, c.labels, 56) }}</div>
+    <div>{{ p.sec(c.banks.areas, c.banks.areas_sub) }}<div class="bars" id="areas">{% for a in n.raw.structures %}<span class="lab" data-bank="{{ a.bank }}">{{ a.area.split(",")[0] }}</span><div data-bank="{{ a.bank }}">{{ p.bar(a.bank, a.n, a.n, n.raw.structures[0].n, "{:,}".format(a.n), 68) }}</div>{% endfor %}</div>
+      <div style="height:18px"></div>{{ p.sec(c.banks.access) }}{{ p.access(c.access) }}<p class="note">{{ c.banks.note }}</p></div>
+  </div></section>
+
+  <section id="s3" role="tabpanel" aria-labelledby="t3" hidden>{{ p.sec(c.tabs[3]) }}<div class="m">{% for a, b, links in c.methods.rows %}<b>{{ a }}</b><span>{{ b }}{% if links %}<span class="links">{% for t, u in links %}<a href="{{ u }}" target="_blank" rel="noopener noreferrer">{{ t }}</a>{% endfor %}</span>{% endif %}</span>{% endfor %}</div></section>
+  {{ p.foot(c) }}
+</div></div>
+<script>
+const D = {{ data | tojson }};
+const SEQ = D.dates.map(d => d.id).filter(id => id !== D.max_id);  // the maximum is not a date, so autoplay skips it
+const S = {product: SEQ[0], bank: "all", sort: "high", desc: true, code: null};
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+const nf = (v, d = 0) => v.toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const th = v => nf(Math.round(v / 1000) * 1000), hu = v => nf(Math.round(v / 100) * 100);
+const area = (d, b) => b === "all" ? d.total : d[b];
+const H = Object.fromEntries(D.hromadas.map(h => [h.code, h]));
+const date = () => D.dates.find(d => d.id === S.product);
+
+function figures() {
+  const banks = S.bank === "all" ? ["right", "left"] : [S.bank], sum = k => banks.reduce((a, b) => a + D.banks[b][k], 0), d = date();
+  const f = [[nf(area(d, S.bank)) + " km²", "flooded, " + d.label], [th(sum("low")) + "–" + th(sum("high")), "residents on land flooded 6–9 June (estimate)"],
+    ["~" + hu(sum("structures")), "affected structures in areas analysed"], [String(D.hromadas.filter(h => banks.includes(h.bank)).length), "hromadas with flooded land"]];
+  $("#kf").innerHTML = f.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("");
+}
+function bars() {
+  const top = Math.max(...D.dates.map(d => d.total));
+  $("#dbars").innerHTML = D.dates.map(d => `<button data-product="${d.id}" aria-pressed="${d.id === S.product}"><span>${d.short}</span><span class="t">${["right", "left"].filter(b => S.bank === "all" || S.bank === b).map(b => `<i class="${b}" style="width:${d[b] / top * 100}%"></i>`).join("")}</span><span class="v">${nf(area(d, S.bank))}</span></button>`).join("");
+}
+function info() {
+  const h = H[S.code], t = h ? `<b>${h.name} hromada</b> (${h.bank} bank)<table><tr><td>Flooded land, 6–9 June</td><td><b style="font-size:14px">${nf(h.km2, 1)} km²</b> (${h.share < .5 ? "under 1" : nf(h.share)}% of its area)</td></tr><tr><td>Residents on it (estimate)</td><td><b style="font-size:14px">${hu(h.low)}–${hu(h.high)}</b></td></tr></table>` : "Point at or select a hromada to see its figures.";
+  $("#info0").innerHTML = $("#info1").innerHTML = t;
+  $$("[data-code]").forEach(e => e.classList.toggle("on", e.dataset.code === S.code));
+}
+function table() {
+  const k = S.sort, rows = D.hromadas.filter(h => S.bank === "all" || h.bank === S.bank).sort((a, b) => (k === "name" ? a.name.localeCompare(b.name) : a[k] - b[k]) * (S.desc ? -1 : 1));
+  $("#tab tbody").innerHTML = rows.map(h => `<tr data-code="${h.code}"><td><i class="${h.bank}"></i>${h.name}</td><td>${h.km2 < .05 ? "under 0.1" : nf(h.km2, 1)}</td><td>${h.share < .5 ? "under 1" : nf(h.share)}</td><td>${h.high < 50 ? "under 50" : h.high < 1000 ? nf(h.low) + "–" + nf(h.high) : hu(h.low) + "–" + hu(h.high)}</td></tr>`).join("");
+  $$("#tab th").forEach(t => t.setAttribute("aria-sort", $("button", t).dataset.k === k ? (S.desc ? "descending" : "ascending") : "none"));
+}
+function showDate(id) {
+  S.product = id;
+  $$(".layer").forEach(g => g.classList.toggle("on", g.dataset.product === id));
+  $$("button[data-product]").forEach(b => b.setAttribute("aria-pressed", b.dataset.product === id));
+  figures();
+}
+// autoplay: runs from the start, stops when the reader picks a date, waits while the map is out of view
+let timer;
+const next = () => showDate(SEQ[(SEQ.indexOf(S.product) + 1) % SEQ.length]);
+function wait() { timer = setTimeout(() => { if (!$("#s0").hidden && !document.hidden) next(); wait(); }, S.product === SEQ.at(-1) ? 3200 : 1800); }
+function play(on) {
+  clearTimeout(timer);
+  $("#play").classList.toggle("on", on); $("#play span").textContent = on ? "Pause" : "Play";
+  $("#kf").setAttribute("aria-live", on ? "off" : "polite");
+  if (on) wait();
+}
+function draw() {
+  $$("#bank button").forEach(b => b.setAttribute("aria-pressed", b.dataset.bank === S.bank));
+  $("#app").classList.toggle("off-right", S.bank === "left"); $("#app").classList.toggle("off-left", S.bank === "right");
+  $$("#areas [data-bank]").forEach(e => e.style.opacity = S.bank === "all" || e.dataset.bank === S.bank ? 1 : .2);
+  bars(); showDate(S.product); table(); info();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"), g = e.target.closest("[data-code]");
+  if (b?.dataset.product) { play(false); showDate(b.dataset.product); return; }
+  if (b?.id === "play") { const on = !b.classList.contains("on"); if (on) next(); play(on); return; }
+  if (b?.dataset.bank) S.bank = b.dataset.bank;
+  else if (b?.dataset.k) { S.desc = S.sort === b.dataset.k ? !S.desc : b.dataset.k !== "name"; S.sort = b.dataset.k; }
+  else if (b?.getAttribute("role") === "tab") { $$(".tabs button").forEach(t => t.setAttribute("aria-selected", t === b)); $$("section").forEach(s => s.hidden = s.id !== b.getAttribute("aria-controls")); return; }
+  else if (g) S.code = g.dataset.code;
+  else return;
+  draw();
+});
+document.addEventListener("pointerover", e => { const g = e.target.closest("[data-code]"); if (g && g.dataset.code !== S.code) { S.code = g.dataset.code; info(); } });
+draw();
+play(!matchMedia("(prefers-reduced-motion: reduce)").matches);
+</script></body></html>

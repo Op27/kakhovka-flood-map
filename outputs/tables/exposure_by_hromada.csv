@@ -1,0 +1,16 @@
+adm3_pcode,adm3_name,adm2_name,adm1_name,bank,flooded_km2,hromada_km2,pop_area_weighted_kontur20220630,pop_hex_touch_kontur20220630,pop_area_weighted_kontur20231101,pop_hex_touch_kontur20231101,estimate_low,estimate_mid,estimate_high,flooded_share_pct
+UA6510015,Khersonska,Khersonskyi,Khersonska,right,111.2,451.1,53220,147910,37390,107540,37390,45300,53220,24.7
+UA6510011,Oleshkivska,Khersonskyi,Khersonska,left,162.1,798.6,18930,27160,11650,22240,11650,15290,18930,20.3
+UA6508003,Holoprystanska,Skadovskyi,Khersonska,left,146.4,928.0,12880,18130,11620,17900,11620,12250,12880,15.8
+UA4802019,Snihurivska,Bashtanskyi,Mykolaivska,right,30.8,636.9,3220,8820,1540,4390,1540,2380,3220,4.8
+UA6506017,Novokakhovska,Kakhovskyi,Khersonska,left,25.3,246.3,2160,7750,1910,8010,1910,2030,2160,10.3
+UA6510007,Darivska,Khersonskyi,Khersonska,right,36.7,443.2,2540,8880,1060,4300,1060,1800,2540,8.3
+UA6510001,Bilozerska,Khersonskyi,Khersonska,right,48.2,407.1,810,3680,1080,4320,810,940,1080,11.9
+UA6502021,Tiahynska,Beryslavskyi,Khersonska,right,30.3,422.2,920,4080,750,3250,750,840,920,7.2
+UA4802009,Horokhivska,Bashtanskyi,Mykolaivska,right,15.5,298.7,830,3070,450,1670,450,640,830,5.2
+UA6508017,Chulakivska,Skadovskyi,Khersonska,left,5.6,1404.6,380,2360,70,450,70,220,380,0.4
+UA6502009,Kalynivska,Beryslavskyi,Khersonska,right,2.3,197.2,260,1280,170,860,170,210,260,1.2
+UA6510017,Chornobaivska,Khersonskyi,Khersonska,right,0.8,241.4,260,1740,130,1400,130,200,260,0.3
+UA4802003,Bereznehuvatska,Bashtanskyi,Mykolaivska,right,0.3,1262.1,30,120,20,60,20,20,30,0.0
+UA6510013,Stanislavska,Khersonskyi,Khersonska,right,1.0,423.8,10,40,10,40,10,10,10,0.2
+UA6506025,Tavriiska,Kakhovskyi,Khersonska,left,0.0,245.4,0,530,0,430,0,0,0,0.0

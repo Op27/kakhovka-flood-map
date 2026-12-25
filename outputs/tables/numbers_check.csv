@@ -1,0 +1,54 @@
+figure,our_value,source_value,source_url,match,note
+"Flooded land, 6 June (Sentinel-3), km²",122.4,120,https://data.humdata.org/dataset/73dd0b08-fd67-4b6b-a23d-fa243bf0efcb,yes,UNOSAT states 'about'; our area from the same polygons in UTM 36N
+"Flooded land, cumulative 6-9 June, km²",616.5,620,https://data.humdata.org/dataset/e494b9c6-d6bf-4a09-9251-b5a87b1ecf4f,yes,UNOSAT states 'about'; our area from the same polygons in UTM 36N
+"Flooded land, 13 June (Sentinel-2), km²",179.8,180,https://data.humdata.org/dataset/c3061b38-f191-49fc-b9fc-cbf65a922bfa,yes,UNOSAT states 'about'; our area from the same polygons in UTM 36N; 31% of the flood zone was under cloud or outside the image - lower bound
+"Flooded land, 21 June (Sentinel-1), km²",21.2,20,https://data.humdata.org/dataset/5096e981-2c00-437f-aae8-33b4e95e8ba2,yes,UNOSAT states 'about'; our area from the same polygons in UTM 36N
+"Flooded land, 7 June (MODIS), km²",366.6,288,https://data.humdata.org/dataset/3ccddfc2-c6a1-4b1b-994e-3e4cbff2cbad,no,UNOSAT's 288 km² refers to the area downstream of the dam; the layer extends beyond it. MODIS is not used in the story
+"Flooded land, 7 June (ICEYE), km²",520.4,520.8,,yes,no stated figure in the HDX description; compared with UNOSAT's own Area_ha attribute
+"Flooded land, 8 June (Sentinel-2), km²",260.7,260.9,,yes,no stated figure in the HDX description; compared with UNOSAT's own Area_ha attribute
+"Flooded land, 9 June (Sentinel-3), km²",463.8,464.2,,yes,no stated figure in the HDX description; compared with UNOSAT's own Area_ha attribute
+"Flooded area as at 8 June (Kherson regional administration, cited by ACAPS), km²",616.5,600,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,approx,"ACAPS: 'more than 2%, or 600 km2' of Kherson oblast as at 8 June; compared with our 6-9 June cumulative extent"
+"Satellite flooded area 6 June / 7 June, ECHO-JRC daily map (in ACAPS), km²",122.4 / 520.4,434.6 / 820.2,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,no,"different product (JRC 'observed flood extent'); the map does not say whether normal water was removed, UNOSAT's layers remove it. Not used in the story"
+"Share of flooded land on the left bank, %",55.0,nearly 70 (as at 8 June),https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,no,"ours: 6-9 June cumulative, each hromada counted on its majority bank, so river islands in Khersonska hromada count as right bank; the regional administration's method is not stated"
+"Flooded land on the right bank, 6-9 June, km²",277.2,,,n/a,our measurement
+"Flooded land on the left bank, 6-9 June, km²",339.3,,,n/a,our measurement
+"People living on land flooded 6-9 June (estimate, range)","67,800-96,400","~110,000",https://data.humdata.org/dataset/e494b9c6-d6bf-4a09-9251-b5a87b1ecf4f,approx,"not like-for-like: UNOSAT counts people 'potentially exposed or living close to flooded areas' with WorldPop 2020; ours is area-weighted Kontur (2022 and 2023 releases), inside the flood only. Our 'in or next to' sensitivity: 176,900-235,500"
+People directly affected as at 7 June (ACAPS citing Ukrinform/Suspilne),"67,800-96,400","42,000",https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,no,"different concept (people reported affected) and date; quoted separately, never merged with our estimate"
+"People on flooded land, right bank (estimate)","42,600-62,100","17,000 (critical risk zone, OCHA 7 June via ACAPS)",https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,no,risk-zone figure from the first day vs our modelled count on the land that actually flooded (includes Kherson city)
+"People on flooded land, left bank (estimate)","25,200-34,300","25,000 (critical risk zone, via ACAPS)",https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,approx,the source figure sits at the low end of our range
+"Share of estimated people in the three most affected hromadas, %",89,,,n/a,"Khersonska, Oleshkivska, Holoprystanska; midpoint of the two Kontur releases"
+"Hromadas with flooded land, 6-9 June",15,,,n/a,COD-AB v05 boundaries
+"Health facilities inside the flood, 6-9 June (OSM)",7,,,n/a,PROVISIONAL: OSM snapshot of Nov 2026; 2023 snapshot pending (ohsome API 403). Not shown on maps
+"Schools, kindergartens, colleges inside the flood, 6-9 June (OSM)",17,,,n/a,"PROVISIONAL, as above"
+"Affected structures, Nova Kakhovka dam area, 6 June (UNOSAT)",346,346,https://data.humdata.org/dataset/6b68a044-2a93-41fa-9809-14e47b023a98,yes,feature count of the UNOSAT layer
+"Affected structures, Kherson City, 7 June (UNOSAT)",4302,4302,https://data.humdata.org/dataset/2fea4a4d-292e-4b01-bc7d-159f2dbbf988,yes,feature count of the UNOSAT layer
+"Affected structures, Antonivka and Dachi, 7 June (UNOSAT)",2025,2025,https://data.humdata.org/dataset/1d8d6125-67e5-4c16-877f-8bca05eff1fb,yes,feature count of the UNOSAT layer
+"Affected structures, Oleshky City, 7 June (UNOSAT)",8016,8016,https://data.humdata.org/dataset/2d071716-cb7b-43e8-ba7e-656ddea6dcd9,yes,feature count of the UNOSAT layer
+"Affected structures, Solontsi and Pidlisne, 7 June (UNOSAT)",1083,1083,https://data.humdata.org/dataset/ff184f78-ecac-45aa-8374-1fa206aecbfa,yes,feature count of the UNOSAT layer
+"Affected structures, Kardashynka and Kokhany, 7 June (UNOSAT)",8728,,,n/a,layer in the shared archive; no HDX description in the manifest
+"Affected structures, Hola Prystan, 8 June (UNOSAT)",7503,,,n/a,layer in the shared archive; no HDX description in the manifest
+"Affected structures in the areas UNOSAT analysed on 6-8 June, left bank",25676,,,n/a,"sum of the analysed areas only; UNOSAT chose these areas, so this is not a full count"
+"Affected structures in the areas UNOSAT analysed on 6-8 June, right bank",6327,,,n/a,"sum of the analysed areas only; UNOSAT chose these areas, so this is not a full count"
+"Affected structures in all analysed areas, 6-8 June",32003,,,n/a,"sum of the two banks; shown rounded to ~32,000"
+"Share of the 6-9 June flood zone seen on 7 June (ICEYE), %",93.0,,,n/a,inside the analysed area and not under cloud; our measurement
+"Share of the 6-9 June flood zone seen on 13 June (Sentinel-2), %",69.0,,,n/a,inside the analysed area and not under cloud; our measurement
+"Residents on flooded land, Khersonska (estimate)","37,390-53,220",,,n/a,111.2 km² flooded; right bank
+"Residents on flooded land, Oleshkivska (estimate)","11,650-18,930",,,n/a,162.1 km² flooded; left bank
+"Residents on flooded land, Holoprystanska (estimate)","11,620-12,880",,,n/a,146.4 km² flooded; left bank
+"Residents on flooded land, Snihurivska (estimate)","1,540-3,220",,,n/a,30.8 km² flooded; right bank
+"Residents on flooded land, Novokakhovska (estimate)","1,910-2,160",,,n/a,25.3 km² flooded; left bank
+"Residents on flooded land, Darivska (estimate)","1,060-2,540",,,n/a,36.7 km² flooded; right bank
+"Residents on flooded land, Bilozerska (estimate)","810-1,080",,,n/a,48.2 km² flooded; right bank
+"Residents on flooded land, Tiahynska (estimate)",750-920,,,n/a,30.3 km² flooded; right bank
+"Residents on flooded land, Horokhivska (estimate)",450-830,,,n/a,15.5 km² flooded; right bank
+"Residents on flooded land, Chulakivska (estimate)",70-380,,,n/a,5.6 km² flooded; left bank
+"Residents on flooded land, Kalynivska (estimate)",170-260,,,n/a,2.3 km² flooded; right bank
+"Residents on flooded land, Chornobaivska (estimate)",130-260,,,n/a,0.8 km² flooded; right bank
+"Residents on flooded land, Bereznehuvatska (estimate)",20-30,,,n/a,0.3 km² flooded; right bank
+"Residents on flooded land, Stanislavska (estimate)",10-10,,,n/a,1.0 km² flooded; right bank
+"Fall in reservoir level, 6 June 07:00 to 8 June 07:00 UTC, m",3.57,16.4 to 12.83,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,n/a,"difference of two quoted levels, 48 hours apart; shown as 3.6"
+Kakhovka Reservoir area (baseline),,2155 km2,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,n/a,quoted from the source
+"Kakhovka Reservoir water level, 06 June 07:00 UTC (in situ; IAEA, Ukrhydroenergo, in ECHO daily map)",,16.4 metres,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,n/a,quoted from the source
+"Kakhovka Reservoir water level, 08 June 07:00 UTC (in situ; IAEA, Ukrhydroenergo, in ECHO daily map)",,12.83 metres,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,n/a,quoted from the source
+"people who could be affected by water supply disruption (over) (EP, Kurkul 06/06/2023, cited by ACAPS)",,1000000 people,https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf,n/a,quoted from the source
+"Distance from the dam to Kherson city centre, km",60,,,n/a,"straight line, measured on map 1 (rounded to 5 km)"

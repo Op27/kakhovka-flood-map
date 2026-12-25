@@ -1,0 +1,31 @@
+{
+  "country": "UKRAINE",
+  "title": "Kakhovka Dam flooding",
+  "cover": {"title": "Flood on the Front Line", "lines": ["Flood on the", "Front Line"], "sub": "The Kakhovka Dam breach, June 2023, mapped with open data", "next": "Swipe",
+    "key_figures": [
+      {"value": "~{{ n.flood_max }} km²", "label": "land flooded in four days"},
+      {"value": "{{ n.people }}", "label": "residents on flooded land (estimate)"},
+      {"value": "{{ n.left_share }}%", "label": "of it on the left bank"}
+    ]},
+  "dates": {"title": "The flood peaked within days and had largely drained by 21 June", "sub": "Flooded land by satellite image date",
+    "note": "* {{ n.unseen_0613 }}% of the flood zone was not visible on 13 June, so that area is a minimum."},
+  "people": {"title": "Three hromadas held {{ n.top3_share }}% of residents on flooded land", "sub": "Residents on land flooded 6–9 June, low to high estimate",
+    "note": "Modelled from Kontur Population. Not a count of people present on the day."},
+  "banks": {"title": "More mapped damage on the left bank, where humanitarian access was blocked", "sub": "Right bank: Government control. Left bank: Russian military control (June 2023)",
+    "note": "Structure counts cover only the areas UNOSAT analysed."},
+  "reservoir": {"title": "The reservoir behind the dam fell {{ n.level_drop }} m in 48 hours", "sub": "Water level in metres, 6–8 June 2023 (UTC)",
+    "key_figures": [
+      {"value": "{{ n.reservoir_km2 }} km²", "label": "reservoir area before the breach"},
+      {"value": "Over {{ n.water_people }}", "label": "people whose water supply could be affected"}
+    ],
+    "note": "Levels: IAEA and Ukrhydroenergo. Water supply: media reports. Both as cited by ACAPS, 9 June 2023."},
+  "methods": {"title": "Data and methods", "sub": "Public data only. Every figure is checked against its source",
+    "rows": [
+      ["Flood", "UNOSAT satellite analysis. Normal water removed; areas measured in UTM 36N."],
+      ["Residents", "Kontur 400 m hexagons, weighted by flooded share. The range is two data releases."],
+      ["Banks", "Each hromada is counted on the bank that holds most of its land."],
+      ["Access", "ACAPS Briefing note, 9 June 2023, and the sources it cites."]
+    ],
+    "limits_title": "Read with care",
+    "limits": ["Residents are modelled; displacement since February 2022 is not captured.", "Structures were counted in {{ n.areas }} selected areas, not everywhere.", "Maps stop in June 2023. No front-line positions or military sites are shown."]}
+}

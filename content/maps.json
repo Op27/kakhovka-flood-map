@@ -1,0 +1,12 @@
+{
+  "country": "UKRAINE",
+  "title": "Kakhovka Dam flooding",
+  "location": {"title": "The dam held back a {{ n.reservoir_km2 }} km² reservoir upstream of Kherson", "sub": "Kakhovka Dam, reservoir and lower Dnipro. Normal water extent, 3–5 June 2023. Control of each bank as of June 2023", "meta": ["Location", "June 2023"]},
+  "dates": {"title": "About {{ n.flood_max }} km² flooded in four days; about {{ n.flood_0621 }} km² remained on 21 June", "sub": "Flooded land by satellite image date. Sensors differ in resolution and coverage, so dates are separate snapshots", "meta": ["Flood extent by date", "6–21 June 2023"],
+            "note": "* 7 June: radar saw {{ n.seen_0607 }}% of the flood zone. 13 June: {{ n.unseen_0613 }}% of the zone was not visible, so the flooded area is a minimum."},
+  "people": {"title": "An estimated {{ n.people }} residents lived on flooded land", "sub": "Circles show residents on land flooded 6–9 June 2023, by hromada", "meta": ["Residents on flooded land", "6–9 June 2023"],
+             "side": "Three hromadas account for {{ n.top3_share }}%", "side_sub": "Low to high estimate",
+             "note": "Modelled from two Kontur Population releases, weighted by flooded area. Not a count of people present on 6 June 2023. UNOSAT, using WorldPop 2020 and including people living close to the flood, estimated about 110,000."},
+  "banks": {"title": "{{ n.left_share }}% of the flooded land was on the left bank, where access was blocked", "sub": "Maximum flood extent, 6–9 June 2023", "meta": ["The two banks compared", "6–9 June 2023"],
+            "note": "Each hromada is counted on the bank that holds most of its land. Structure counts cover only the areas UNOSAT analysed."}
+}

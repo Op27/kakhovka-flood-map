@@ -1,0 +1,23 @@
+{
+  "country": "UKRAINE",
+  "title": "Kakhovka Dam flooding",
+  "meta": ["Interactive dashboard", "Data for 6–21 June 2023"],
+  "tabs": ["Flood map", "Residents", "Two banks", "Data and methods"],
+  "map": {"title": "Flooded land by date", "sub": "Choose a date. Point at a hromada for details",
+          "chart": "Flooded land by image date", "chart_sub": "km². Sensors differ, so dates are separate snapshots",
+          "note": "7 June: radar saw {{ n.seen_0607 }}% of the flood zone. 13 June: {{ n.unseen_0613 }}% of the zone was not visible, so the flooded area is a minimum."},
+  "people": {"title": "Residents on flooded land, by hromada", "sub": "Circles show the estimate for land flooded 6–9 June 2023",
+             "table": "All hromadas with flooded land", "table_sub": "Select a column heading to sort",
+             "note": "Modelled from two Kontur Population releases and weighted by flooded area. Not a count of people present on 6 June 2023."},
+  "banks": {"title": "The two banks compared", "sub": "Right bank: Government control. Left bank: Russian military control (June 2023)",
+            "areas": "Affected structures by area", "areas_sub": "Areas UNOSAT analysed, 6–8 June 2023",
+            "access": "Humanitarian access", "note": "Each hromada is counted on the bank that holds most of its land. Structure counts cover only the areas UNOSAT analysed."},
+  "methods": {"rows": [
+      ["Flood extent", "UNOSAT satellite analysis (activation FL20230606UKR). Water present on 3–5 June is removed. Areas are measured in UTM 36N.", [["6 June", "https://data.humdata.org/dataset/73dd0b08-fd67-4b6b-a23d-fa243bf0efcb"], ["6–9 June (includes 7 and 9 June)", "https://data.humdata.org/dataset/e494b9c6-d6bf-4a09-9251-b5a87b1ecf4f"], ["13 June", "https://data.humdata.org/dataset/c3061b38-f191-49fc-b9fc-cbf65a922bfa"], ["21 June", "https://data.humdata.org/dataset/5096e981-2c00-437f-aae8-33b4e95e8ba2"]]],
+      ["Residents", "Kontur Population, 400 m hexagons, weighted by the flooded share of each hexagon. The range is the June 2022 and November 2023 releases.", [["Kontur Population: Ukraine", "https://data.humdata.org/dataset/kontur-population-ukraine"]]],
+      ["Banks", "Each hromada (OCHA COD-AB) is counted on the bank that holds most of its land.", [["OCHA administrative boundaries: Ukraine", "https://data.humdata.org/dataset/cod-ab-ukr"]]],
+      ["Structures", "Point counts from {{ n.areas }} areas UNOSAT analysed in detail. Not a full damage census. Hola Prystan and Kardashynka have no page of their own; their layers are in the same UNOSAT download.", [["Kherson", "https://data.humdata.org/dataset/2fea4a4d-292e-4b01-bc7d-159f2dbbf988"], ["Oleshky", "https://data.humdata.org/dataset/2d071716-cb7b-43e8-ba7e-656ddea6dcd9"], ["Antonivka and Dachi", "https://data.humdata.org/dataset/1d8d6125-67e5-4c16-877f-8bca05eff1fb"], ["Solontsi and Pidlisne", "https://data.humdata.org/dataset/ff184f78-ecac-45aa-8374-1fa206aecbfa"], ["Nova Kakhovka dam area", "https://data.humdata.org/dataset/6b68a044-2a93-41fa-9809-14e47b023a98"]]],
+      ["Access and evacuations", "ACAPS Briefing note, 9 June 2023, and the sources it cites.", [["ACAPS Briefing note (PDF)", "https://www.acaps.org/fileadmin/Data_Product/Main_media/20230609_acaps_briefing_note_ukraine_flooding_due_to_the_destruction_of_the_kakhovka_dam.pdf"]]],
+      ["Code", "Scripts, tables and maps for this page.", [["github.com/Op27/kakhovka-flood-map", "https://github.com/Op27/kakhovka-flood-map"]]],
+      ["Not shown", "Front-line positions, military sites, evacuation routes and personal data.", []]]}
+}
